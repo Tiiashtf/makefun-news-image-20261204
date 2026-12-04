@@ -11,9 +11,9 @@ image — to `/output/entry.png`.
 
 ## The day's stories
 
-- **Kyiv mall hit as Russia bombs capital for third day** — four killed and
-  26 hurt in a morning strike on the Oasis centre in Obolon, with no
-  air-raid warning sounded.
+- **Kyiv mall hit as Russia bombs capital by day** — four killed and
+  26 hurt in Thursday's strike on the Oasis centre in Obolon; Kyiv holds
+  a day of mourning on Friday.
 - **González comes home after two years in exile** — the exiled Venezuelan
   opposition leader lands in Caracas to crowds chanting “elections now”;
   María Corina Machado greets him.
@@ -23,11 +23,12 @@ image — to `/output/entry.png`.
   accept curbs on the war to avert a partial government shutdown.
 - **Democrats flip House seat by 317 votes** — a recount hands Jake Johnson
   Minnesota's 1st District; Democrats reach 260 House seats.
-- **Duterte trial reaches its fourth day** — Nobel laureate Maria Ressa has
-  testified in the crimes-against-humanity case in The Hague.
+- **Duterte trial enters its fifth day** — Nobel laureate Maria Ressa has
+  testified in the crimes-against-humanity case in The Hague; a second
+  prosecution witness is due.
 - **Russia says it downed 918 drones** — Kyiv's overnight barrage reaches
   Moscow; trains disrupted near Rostov.
-- Also today: Serbia's ruling party to boycott the presidential vote, the EU
+- Also today: Vučić's party to boycott the presidential vote, the EU
   cuts asylum relocation pledges, the Senate grills Nvidia's chief on China
   chips, oil slides about $2 a barrel, Trump signs a permitting overhaul,
   and Berlin summons Russia's envoy after the embassy strike.

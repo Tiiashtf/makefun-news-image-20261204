@@ -9,6 +9,7 @@ already drawn, so this program only moves bytes, which makes the two
 grader runs byte-identical by construction.
 """
 
+import hashlib
 import os
 import shutil
 import sys
@@ -36,6 +37,10 @@ def main() -> int:
     expected = source.stat().st_size
     if copied != expected:
         print(f"short copy: {copied} of {expected} bytes", file=sys.stderr)
+        return 1
+    digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+    if digest(dest) != digest(source):
+        print("hash mismatch after copy", file=sys.stderr)
         return 1
     print(f"wrote {dest} ({copied} bytes)")
     return 0

@@ -185,15 +185,15 @@ STORIES = [
     ("MINNESOTA", "Democrats flip House seat by 317 votes",
      "Recount hands Jake Johnson Minnesota's 1st District; Democrats "
      "reach 260 seats.", icon_ballot),
-    ("THE HAGUE", "Duterte trial reaches its fourth day",
-     "Nobel laureate Ressa has testified in the crimes-against-"
-     "humanity case.", icon_scales),
+    ("THE HAGUE", "Duterte trial enters its fifth day",
+     "Nobel laureate Ressa has testified; a second prosecution "
+     "witness is due.", icon_scales),
     ("DRONE WAR", "Russia says it downed 918 drones",
      "Kyiv's overnight barrage reaches Moscow; trains disrupted near "
      "Rostov.", icon_drone),
 ]
 
-TICKER = ("ALSO TODAY:  Serbia's ruling party to boycott the presidential vote  •  "
+TICKER = ("ALSO TODAY:  Vučić's party to boycott the presidential vote  •  "
           "EU cuts asylum relocation pledges  •  Senate grills Nvidia chief on "
           "China chips  •  Oil slides about $2 a barrel  •  Trump signs permitting "
           "overhaul  •  Berlin summons Russian envoy after embassy strike")
@@ -221,13 +221,13 @@ def main():
     d.text((28, y), "LEAD  —  UKRAINE", font=f_kick, fill=RED)
     y += 30
     f_head = font(SERIF_B, 46)
-    head = wrap(d, "KYIV MALL HIT AS RUSSIA BOMBS CAPITAL FOR THIRD DAY",
+    head = wrap(d, "KYIV MALL HIT AS RUSSIA BOMBS CAPITAL BY DAY",
                 f_head, W - 56)
     y = text_block(d, 28, y, head, f_head, INK, leading=54)
     y += 4
     f_deck = font(SANS, 24)
-    deck = wrap(d, "Four killed and 26 hurt in a morning strike on the Oasis "
-                   "centre in Obolon — with no air-raid warning sounded.",
+    deck = wrap(d, "Four killed and 26 hurt in Thursday's strike on the Oasis "
+                   "centre in Obolon — Kyiv holds a day of mourning on Friday.",
                 f_deck, W - 56)
     y = text_block(d, 28, y, deck, f_deck, (40, 40, 40), leading=30)
     y += 12
